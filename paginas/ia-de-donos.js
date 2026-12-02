@@ -223,7 +223,7 @@ window.mddIAMontar=function(ROOT){
       return '<li class="ag-c" data-cat="'+a[1]+'"><div class="ag-c__top"><span class="ag-c__cat">'+esc(a[0])+'</span>'+tag+'</div>'+
         '<h3 class="ag-c__nome">'+esc(k.nome)+'</h3><p class="ag-c__desc">'+esc(k.paraQue)+'</p>'+
         '<div class="ag-c__ex"><small class="ag-c__como">No Sistema de Donos, é só pedir assim:</small><q>'+esc(k.exemplo)+'</q></div>'+
-        (k.id?'<button class="ag-c__baixar" type="button" data-skill="'+esc(k.id)+'" aria-label="Baixar o agente '+esc(k.nome)+' em .zip"><span><svg class="ic" aria-hidden="true"><use href="#i-baixa"/></svg><span data-t>Baixar agente</span></span><small>para usar só este agente</small></button>':'')+'</li>';
+        (k.id?'<button class="ag-c__baixar" type="button" data-skill="'+esc(k.id)+'"'+(k.partes&&k.partes.length?' data-partes="'+esc(k.partes.join(','))+'"':'')+' aria-label="Baixar o agente '+esc(k.nome)+' em .zip"><span><svg class="ic" aria-hidden="true"><use href="#i-baixa"/></svg><span data-t>Baixar agente</span></span><small>'+(k.partes&&k.partes.length?'vem completo, com as '+(k.partes.length+1)+' etapas':'para usar só este agente')+'</small></button>':'')+'</li>';
     }
     /* baixar um agente só: monta o .zip da pasta da skill direto do repositório público */
     var ARV=null;
@@ -241,13 +241,14 @@ window.mddIAMontar=function(ROOT){
       var b=ev.target.closest&&ev.target.closest('.ag-c__baixar');if(!b||!ROOT.contains(b)||b.getAttribute('aria-busy')==='true')return;
       var REPO=cfg().repo, PASTA=cfg().pasta; if(!REPO||!PASTA)return;
       var id=b.dataset.skill, sp=$('[data-t]',b), txt=sp.textContent, pre=PASTA+id+'/';
+      var pres=[id].concat((b.dataset.partes||'').split(',').filter(Boolean)).map(function(x){return PASTA+x+'/'});
       b.setAttribute('aria-busy','true');sp.textContent='Preparando…';
       Promise.all([arvore(),zipLib()]).then(function(r){
-        var arqs=r[0].filter(function(p){return p.indexOf(pre)===0}), zip=new r[1]();
+        var arqs=r[0].filter(function(p){return pres.some(function(q){return p.indexOf(q)===0})}), zip=new r[1]();
         if(!arqs.length)throw new Error('sem arquivos');
         return Promise.all(arqs.map(function(p){
           return fetch('https://raw.githubusercontent.com/'+REPO+'/main/'+p.split('/').map(encodeURIComponent).join('/')).then(function(x){if(!x.ok)throw x;return x.arrayBuffer()})
-            .then(function(buf){zip.file(id+'/'+p.slice(pre.length),buf)});
+            .then(function(buf){zip.file(p.slice(PASTA.length),buf)});
         })).then(function(){return zip.generateAsync({type:'blob'})});
       }).then(function(blob){
         var a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download=id+'.zip';document.body.appendChild(a);a.click();a.remove();
@@ -266,6 +267,9 @@ window.mddIAMontar=function(ROOT){
     fetch(URL_CAT,{cache:'no-cache'}).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(d){
       /* mostra todas as skills do catálogo, o mesmo número que o Claude diz no teste; para esconder uma, "vitrine": false */
       var ks=(d.skills||[]).filter(function(k){return k&&k.nome&&k.paraQue&&k.exemplo&&k.vitrine!==false});
+      /* plugin com várias skills (ex.: Máquina de Carrosséis): só a porta de entrada vira card; as "partes" vão juntas no .zip dela */
+      var partes={};ks.forEach(function(k){(k.partes||[]).forEach(function(x){partes[x]=1})});
+      ks=ks.filter(function(k){return !partes[k.id]});
       if(ks.length<5)return;
       ks=ks.map(function(k,i){var a=AREAS[chave(k.area)],o=a?ORDEM.indexOf(a[1]):99;return{k:k,o:o,i:i}}).sort(function(x,y){return x.o-y.o||x.i-y.i}).map(function(x){return x.k});
       var f=($('.cat[aria-pressed="true"]')||{dataset:{f:'todos'}}).dataset.f;
