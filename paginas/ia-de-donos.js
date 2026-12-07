@@ -412,32 +412,19 @@ window.mddIAMontar=function(ROOT){
     },true);
     window.mddTrava=function(on,cfg){aplica(on,cfg,false)};
 
-    /* checagem no servidor: manda o token de sessão do próprio membro; o servidor pergunta à Waid
-       quem é o dono dele e decide. Só volta a config se liberar. Qualquer falha deixa travado. */
-    if(window.MDD_TRAVA===false){aplica(false,window.MDD_CFG);return}
-    var ck={};
-    document.cookie.split(';').forEach(function(p){
-      var i=p.indexOf('='); if(i<1)return;
-      try{ck[p.slice(0,i).trim()]=decodeURIComponent(p.slice(i+1))}catch(e){}
+    /* trava de 7 dias DESLIGADA de vez (07/12/2026, pedido do Felipe): a trava foi descontinuada e,
+       no app/celular, qualquer falha na consulta ao servidor deixava os agentes com cadeado. A página
+       agora abre sempre liberada, com a mesma config que o servidor (ia-donos-trava) devolvia. */
+    aplica(false,window.MDD_CFG||{
+      endereco:'manualdedonos/sistema-de-donos',
+      repo:'manualdedonos/sistema-de-donos',
+      pasta:'plugins/sistema-de-donos/skills/',
+      catalogo:'https://raw.githubusercontent.com/manualdedonos/sistema-de-donos/main/catalogo.json',
+      prints:[
+        {src:'https://www.manualdedonos.com.br/kit-de-dono/img/menu-personalizacao.png',alt:'Menu lateral do Claude com Personalização marcado em laranja',legenda:'Passo 2: Personalização, no menu da esquerda'},
+        {src:'https://www.manualdedonos.com.br/kit-de-dono/img/janela-marketplace.png',alt:'Janela Adicionar marketplace com o campo URL, Sincronizar automaticamente e o botão Sincronizar marcados',legenda:'Passo 2: janela Adicionar marketplace'}
+      ]
     });
-    /* sem cookie (app/celular) também pergunta ao servidor: com a trava desligada ele libera qualquer um;
-       com ela ligada, sem token ele recusa e a página fica travada, como antes. */
-    if(!window.fetch){aplica(true);return}
-    /* já liberou nesta sessão de navegador: não chama o servidor de novo. Travado não é guardado. */
-    var CHAVE='mdd-ia-liberado';
-    try{var salvo=JSON.parse(sessionStorage.getItem(CHAVE)||'null'); if(salvo&&salvo.cfg){aplica(false,salvo.cfg);return}}catch(e){}
-    aplica(true,null,true);
-    var decidiu=0, limite=setTimeout(function(){if(!decidiu){decidiu=1;aplica(true)}},10000);
-    fetch('https://bzbrunxmltnzwwhzxkfo.supabase.co/functions/v1/ia-donos-trava',{
-      method:'POST', credentials:'omit', headers:{'content-type':'application/json'},
-      body:JSON.stringify({t:ck.access_token||'',k:ck.api_key||''})
-    }).then(function(r){return r.json()}).then(function(d){
-      if(decidiu&&!(d&&d.liberado===true&&d.cfg))return;
-      decidiu=1; clearTimeout(limite);
-      if(!(d&&d.liberado===true&&d.cfg)){aplica(true);return}
-      try{sessionStorage.setItem(CHAVE,JSON.stringify({cfg:d.cfg}))}catch(e){}
-      aplica(false,d.cfg);
-    }).catch(function(){if(!decidiu){decidiu=1;clearTimeout(limite);aplica(true)}});
   })();
 };
 [].forEach.call(document.querySelectorAll(".mdd-ia-raiz"),function(r){window.mddIAMontar(r)});
