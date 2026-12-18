@@ -30,28 +30,32 @@ window.mddIAMontar=function(ROOT){
 
 
   /* IA indicada pelo painel IA de Donos (?ia=<id> ou #ia-<id>): rola até o card dela e destaca.
-     A página continua crescendo depois de abrir (imagens, fontes, animações), então o card é recentralizado
-     sempre que o tamanho muda, por até 7 s, e para assim que a pessoa mexe na rolagem.
+     O catálogo redesenha os cards depois de carregar e a página continua crescendo (imagens, fontes), então o card
+     é procurado de novo a cada tentativa e recentralizado quando os cards mudam ou a página muda de tamanho,
+     por até 8 s depois de aparecer. Para assim que a pessoa rola, clica ou digita.
      Se a IA não existir, a página abre normal. Só aceita id com letras minúsculas, números e hífen. */
   (function(){
     var m=(location.search.match(/[?&]ia=([a-z0-9-]{1,80})(?:&|$)/)||location.hash.match(/^#ia-([a-z0-9-]{1,80})$/)||[])[1]; if(!m)return;
-    var t0=Date.now(), mexeu=false;
-    ['wheel','touchstart','keydown','mousedown'].forEach(function(n){addEventListener(n,function(){mexeu=true},{passive:true,once:true})});
-    (function procura(){
-      var b=ROOT.querySelector('[data-skill="'+m+'"]'), c=b&&(b.closest('.ag-c')||b);
-      if(!c){ if(Date.now()-t0<15000)setTimeout(procura,300); return; }
-      c.classList.add('is-in','is-alvo');
-      var fim=Date.now()+7000, ro=null;
-      function centra(suave){
-        if(mexeu||Date.now()>fim){ if(ro)ro.disconnect(); return; }
-        var r=c.getBoundingClientRect(), meio=r.top+r.height/2, alvo=innerHeight/2;
-        if(Math.abs(meio-alvo)>48) c.scrollIntoView({behavior:suave?'smooth':'auto',block:'center'});
-      }
-      setTimeout(function(){centra(true)},200);
-      [900,1800,3000,4500,6500].forEach(function(ms){setTimeout(function(){centra(false)},ms)});
-      if('ResizeObserver' in window){ var t=0; ro=new ResizeObserver(function(){clearTimeout(t);t=setTimeout(function(){centra(false)},120)}); ro.observe(document.body); ro.observe(ROOT); }
-      setTimeout(function(){c.classList.remove('is-alvo')},9000);
+    var t0=Date.now(), mexeu=false, fim=0, obs=[];
+    ['wheel','touchmove','keydown','mousedown'].forEach(function(n){addEventListener(n,function(){mexeu=true},{passive:true,once:true})});
+    function pega(){ var b=ROOT.querySelector('[data-skill="'+m+'"]'); return b&&(b.closest('.ag-c')||b); }
+    function para(){ obs.forEach(function(o){o.disconnect()}); obs=[]; }
+    function centra(suave){
+      if(mexeu||(fim&&Date.now()>fim)){ para(); return; }
+      var c=pega(); if(!c)return;
+      if(!fim)fim=Date.now()+8000;
+      if(!c.classList.contains('is-alvo'))c.classList.add('is-in','is-alvo');
+      var r=c.getBoundingClientRect(), meio=r.top+r.height/2, alvo=innerHeight/2;
+      if(Math.abs(meio-alvo)>48) c.scrollIntoView({behavior:suave?'smooth':'auto',block:'center'});
+    }
+    var t=0; function logo(){ clearTimeout(t); t=setTimeout(function(){centra(false)},150); }
+    if('MutationObserver' in window){ var mo=new MutationObserver(logo); mo.observe(ROOT,{childList:true,subtree:true}); obs.push(mo); }
+    if('ResizeObserver' in window){ var ro=new ResizeObserver(logo); ro.observe(document.body); ro.observe(ROOT); obs.push(ro); }
+    (function tenta(){
+      if(mexeu||Date.now()-t0>15000||(fim&&Date.now()>fim)){ if(!fim||Date.now()>fim)para(); return; }
+      centra(!fim); setTimeout(tenta,fim?700:300);
     })();
+    setTimeout(function(){ var c=pega(); if(c)c.classList.remove('is-alvo'); }, 12000);
   })();
 
   /* entrada suave */
