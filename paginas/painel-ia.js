@@ -161,7 +161,7 @@ window.mddPainelMontar = function(ROOT){
         if (n >= texto.length && feitas < linhas.length) { fecha(linhas[feitas++]); atual = ""; }
         vivo.innerHTML = (/^\s*(?:[-•]\s*)?!?\[/.test(atual) ? "" : linha(parcial(atual))) + (n < texto.length ? '<span class="cursor"></span>' : "");
         acompanha();
-        if (n < texto.length) requestAnimationFrame(quadro); else { vivo.remove(); fim(); }
+        if (n < texto.length) setTimeout(quadro, 16); else { vivo.remove(); fim(); } // setTimeout e não requestAnimationFrame: segue escrevendo mesmo com a aba em segundo plano
       })();
     });
   }
