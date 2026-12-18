@@ -40,5 +40,208 @@
   "manual": "Manual de go-to-market: estratégias para gerar mais receita pro seu negócio [#20]",
   "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-go-to-market-estrategias-para-gerar-mais-receita-pro-seu-negocio-20-178854149263344?classId=2038",
   "fonte": "imagem do PDF anexo do manual 283 (go-to-market)"
+ },
+ "m184": {
+  "imagem": "/frameworks/m184.jpg",
+  "legenda": "Mapa das 52 semanas e 4 camadas",
+  "manual": "Como criar oportunidades de vendas, com um calendário comercial. [#10]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-criar-oportunidades-de-vendas-com-um-calendario-comercial-10-1788456630970?classId=1939",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m245": {
+  "imagem": "/frameworks/m245.jpg",
+  "legenda": "Triângulo Mágico do Modelo de Negócios",
+  "manual": "Como melhorar o seu modelo de negócios [#2]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-melhorar-o-seu-modelo-de-negocios-2-17885414926306?classId=2000",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m247": {
+  "imagem": "/frameworks/m247.jpg",
+  "legenda": "Os 5 pilares de uma boa sociedade",
+  "manual": "Tudo que você precisa saber sobre sociedade [#3]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/tudo-que-voce-precisa-saber-sobre-sociedade-3-17885414926318?classId=2002",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m250": {
+  "imagem": "/frameworks/m250.jpg",
+  "legenda": "Modelo de Gestão, Valores até Desempenho",
+  "manual": "Como implementar e começar um Modelo de Gestão [#4]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-implementar-e-comecar-um-modelo-de-gestao-4-178854149263111?classId=2005",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m252": {
+  "imagem": "/frameworks/m252.jpg",
+  "legenda": "Método ACP, Audiência, Comunidade, Produto",
+  "manual": "Como construir produtos que vendem: o funil ACP [#5]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-construir-produtos-que-vendem-o-funil-acp-5-178854149263113?classId=2007",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m255": {
+  "imagem": "/frameworks/m255.jpg",
+  "legenda": "Motivação, Casca e Cobrança",
+  "manual": "Como ser um bom líder: O manual do Bernardinho [#6]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-ser-um-bom-lider-o-manual-do-bernardinho-6-178854149263116?classId=2010",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m258": {
+  "imagem": "/frameworks/m258.jpg",
+  "legenda": "Mapa de Crescimento em 3 estágios",
+  "manual": "O manual de escala do Guilherme Benchimol [#7]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-manual-de-escala-do-guilherme-benchimol-7-178854149263119?classId=2013",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m260": {
+  "imagem": "/frameworks/m260.jpg",
+  "legenda": "Os 5 saltos da commodity ao premium",
+  "manual": "Como escalar serviços e transformar commodity em diferencial: o manual da Nat Beauty [#8]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-escalar-servicos-e-transformar-commodity-em-diferencial-o-manual-da-nat-bea-178854149263221?classId=2015",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m262": {
+  "imagem": "/frameworks/m262.jpg",
+  "legenda": "As 4 disciplinas da execução (4DX)",
+  "manual": "Como criar disciplina operacional e fazer seu time entregar mais [#9]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-criar-disciplina-operacional-e-fazer-seu-time-entregar-mais-9-178854149263223?classId=2017",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m265": {
+  "imagem": "/frameworks/m265.jpg",
+  "legenda": "Manual de Marca Pessoal em 4 passos",
+  "manual": "Como transformar marca pessoal em canal de aquisição, com Crasto [#11]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-transformar-marca-pessoal-em-canal-de-aquisicao-com-crasto-11-178854149263226?classId=2020",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m267": {
+  "imagem": "/frameworks/m267.jpg",
+  "legenda": "5 pilares para crescer serviços com qualidade",
+  "manual": "Como crescer serviços com qualidade e caixa, por Anny Meisler [#12]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-crescer-servicos-com-qualidade-e-caixa-por-anny-meisler-12-178854149263228?classId=2022",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m269": {
+  "imagem": "/frameworks/m269.jpg",
+  "legenda": "Zona de potência do dono (2x2)",
+  "manual": "Como \"sair\" do operacional sem desmoronar empresa [#13]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-sair-do-operacional-sem-desmoronar-empresa-13-178854149263230?classId=2024",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m271": {
+  "imagem": "/frameworks/m271.jpg",
+  "legenda": "Contratação em 3 etapas",
+  "manual": "Como achar e contratar gente boa, que destrava o negócio [#14]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-achar-e-contratar-gente-boa-que-destrava-o-negocio-14-178854149263232?classId=2026",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m273": {
+  "imagem": "/frameworks/m273.jpg",
+  "legenda": "Os 7 mandamentos da IA em vendas",
+  "manual": "Como vender mais com IA e WhatsApp [#15]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-vender-mais-com-ia-e-whatsapp-15-178854149263234?classId=2028",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m275": {
+  "imagem": "/frameworks/m275.jpg",
+  "legenda": "Os 3 Pilares do Método VPI",
+  "manual": "Como vender mais por indicação [#16]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-vender-mais-por-indicacao-16-178854149263336?classId=2030",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m277": {
+  "imagem": "/frameworks/m277.jpg",
+  "legenda": "As 3 fases de crescimento da Stone",
+  "manual": "O manual de vendas e gestão que destravou o crescimento da Stone  [#17]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-manual-de-vendas-e-gestao-que-destravou-o-crescimento-da-stone-17-178854149263338?classId=2032",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m279": {
+  "imagem": "/frameworks/m279.jpg",
+  "legenda": "Perfil do cliente define o impacto",
+  "manual": "Manual da reforma tributária: o que donos precisam saber e fazer [#18]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-da-reforma-tributaria-o-que-donos-precisam-saber-e-fazer-178854149263340?classId=2034",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m281": {
+  "imagem": "/frameworks/m281.jpg",
+  "legenda": "Plano de Receita em 3 estágios",
+  "manual": "Processo comercial: manual para destravar as vendas [#19]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/processo-comercial-manual-para-destravar-as-vendas-178854149263342?classId=2036",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m285": {
+  "imagem": "/frameworks/m285.jpg",
+  "legenda": "As 3 fases de todo negócio",
+  "manual": "O manual de crescimento da Reserva: práticas para destravar negócios [#21]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-manual-de-crescimento-da-reserva-praticas-para-destravar-negocios-21-178854149263346?classId=2040",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m287": {
+  "imagem": "/frameworks/m287.jpg",
+  "legenda": "Framework de StoryBrand",
+  "manual": "O Manual de Implementação",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-manual-de-implementacao-1789057789920?classId=2043",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m288": {
+  "imagem": "/frameworks/m288.jpg",
+  "legenda": "Não comece pela IA, comece pela jornada",
+  "manual": "O Mapa da Jornada do Cliente",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-mapa-da-jornada-do-cliente-1789058058973?classId=2044",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m350": {
+  "imagem": "/frameworks/m350.jpg",
+  "legenda": "Método PSA, Problema, Solução, Arte",
+  "manual": "Manual de Inovação, Marca e Produto do Caio Amato, CEO Global da Oakley [#24]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-inovacao-marca-e-produto-do-caio-amato-ceo-global-da-oakley-24-17926761375873?classId=2137",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m351": {
+  "imagem": "/frameworks/m351.jpg",
+  "legenda": "Os 3 sistemas de um negócio que dura",
+  "manual": "Mentoria do Manual: Gestão, processos e cultura [#22]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/mentoria-do-manual-gestao-processos-e-cultura-22-17926761376524?classId=2139",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m353": {
+  "imagem": "/frameworks/m353.jpg",
+  "legenda": "Education Marketing, 4 loops de crescimento",
+  "manual": "O que te impede de crescer 10x? O Manual de Aquisição do João Carrilho [#23]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-que-te-impede-de-crescer-10x-o-manual-de-aquisicao-do-joao-carrilho-23-17926761378706?classId=2143",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m355": {
+  "imagem": "/frameworks/m355.jpg",
+  "legenda": "Mapa das Alavancas de Crescimento",
+  "manual": "Manual de Growth: como encontrar as alavancas de crescimento do seu negócio [#25]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-growth-como-encontrar-as-alavancas-de-crescimento-do-seu-negocio-25-17926761381228?classId=2147",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m388": {
+  "imagem": "/frameworks/m388.jpg",
+  "legenda": "Os 3 degraus da IA",
+  "manual": "Como escalar a sua empresa com IA sem contratar mais pessoas: Manual do Bruno Okamoto [#32]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-escalar-a-sua-empresa-com-ia-sem-contratar-mais-pessoas-manual-do-bruno-oka-1795121412051?classId=2196",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m390": {
+  "imagem": "/frameworks/m390.jpg",
+  "legenda": "Iceberg das 5 etapas da marca",
+  "manual": "Como você usa marca pra sair da guerra de preço: Manual de Branding [#33]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-voce-usa-marca-pra-sair-da-guerra-de-preco?classId=2192",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m393": {
+  "imagem": "/frameworks/m393.jpg",
+  "legenda": "Template dos 4 Pilares",
+  "manual": "Como você erra menos e cria diferencial competitivo no seu mercado: O Manual do Akkari [#34]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-do-akkari-como-decidir-feito-jogador-de-poker-34-1795821434676?classId=2202",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m398": {
+  "imagem": "/frameworks/m398.jpg",
+  "legenda": "Velocidade de Dono, 4 pilares de cultura",
+  "manual": "Manual do Diego Barreto: como inovar rápido e implementar cultura de IA, do jeito iFood [#36]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-do-diego-barreto-como-transformar-dados-e-ia-em-receita-36-1797025381328?classId=2274",
+  "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
  }
 }

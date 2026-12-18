@@ -72,7 +72,7 @@ window.mddPainelMontar = function(ROOT){
   fetch(ASSETS + "frameworks/frameworks.json").then(function(r){ return r.ok ? r.json() : {}; }).then(function(j){ FW = j || {}; }).catch(function(){});
   var FW_TAG = /^\s*!\[([^\]\n]{1,120})\]\(framework:([a-z0-9-]{1,80})\)\s*$/;
   function framework(id){
-    var f = FW[id]; if (!f || !/^\/frameworks\/[a-z0-9-]+\.png$/.test(f.imagem)) return "";
+    var f = FW[id]; if (!f || !/^\/frameworks\/[a-z0-9-]+\.(png|jpg)$/.test(f.imagem)) return "";
     var sl = (f.link || "").match(/\/m\/lessons\/([a-z0-9-]+)/); if (sl) vistos["m:" + sl[1]] = 1; // a imagem já leva ao manual, então o card dele não repete
     var link = LINK_OK.test(f.link || "") ? ' · <a href="' + f.link.replace(/"/g, "%22") + '" target="_blank" rel="noopener">Abrir manual →</a>' : "";
     return '<figure class="mdd-fw"><button type="button" data-zoom="' + ASSETS + f.imagem.slice(1) + '" aria-label="Ampliar imagem"><img src="' + ASSETS + f.imagem.slice(1) + '" alt="' + esc(f.legenda || "") + '" loading="lazy"><span class="leg"><span><b>' + esc(f.legenda || "") + '</b> · do manual ' + esc(f.manual || "") + '</span></span></button><span class="leg" style="border:0;padding:6px 2px 0">' + link.replace(/^ · /, "") + '</span></figure>';
