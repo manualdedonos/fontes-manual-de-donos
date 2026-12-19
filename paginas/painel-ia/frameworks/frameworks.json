@@ -772,14 +772,6 @@
   "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
   "quando": "Quando o dono quer entender qual camada da IA usar para cada tarefa."
  },
- "m288-2": {
-  "imagem": "/frameworks/m288-2.jpg",
-  "legenda": "Jornada do cliente e pontos de contato",
-  "manual": "O Mapa da Jornada do Cliente",
-  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-mapa-da-jornada-do-cliente-1789058058973?classId=2044",
-  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
-  "quando": "Quando precisa listar cada ponto de contato do cliente, do anúncio ao pós-venda."
- },
  "m334-2": {
   "imagem": "/frameworks/m334-2.jpg",
   "legenda": "Lacuna do ROI e os quatro movimentos",
@@ -923,14 +915,6 @@
   "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-growth-como-encontrar-as-alavancas-de-crescimento-do-seu-negocio-25-17926761381228?classId=2147",
   "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
   "quando": "Quando a conta não fecha e você quer escolher o que ajustar primeiro."
- },
- "m356-2": {
-  "imagem": "/frameworks/m356-2.jpg",
-  "legenda": "Jornada do cliente e pontos de contato",
-  "manual": "IA de Experiência do Cliente para gerar mais recompra [#21]",
-  "link": "https://plataforma.manualdedonos.com.br/m/lessons/ia-de-experiencia-do-cliente-para-gerar-mais-recompra-21-17926761381779?classId=2149",
-  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
-  "quando": "Quando você vai listar cada etapa da jornada e seus pontos de contato antes de usar IA."
  },
  "m357-2": {
   "imagem": "/frameworks/m357-2.jpg",
