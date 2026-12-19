@@ -243,5 +243,901 @@
   "manual": "Manual do Diego Barreto: como inovar rápido e implementar cultura de IA, do jeito iFood [#36]",
   "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-do-diego-barreto-como-transformar-dados-e-ia-em-receita-36-1797025381328?classId=2274",
   "fonte": "imagem do PDF do manual (escolhida por IA, revisada em 18/12)"
+ },
+ "m184-2": {
+  "imagem": "/frameworks/m184-2.jpg",
+  "legenda": "Exemplo de calendário comercial anual",
+  "manual": "Como criar oportunidades de vendas, com um calendário comercial. [#10]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-criar-oportunidades-de-vendas-com-um-calendario-comercial-10-1788456630970?classId=1939",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono precisa ver como ficam doze meses de datas e preparação."
+ },
+ "m184-3": {
+  "imagem": "/frameworks/m184-3.jpg",
+  "legenda": "Os 8 calendários por tipo de negócio",
+  "manual": "Como criar oportunidades de vendas, com um calendário comercial. [#10]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-criar-oportunidades-de-vendas-com-um-calendario-comercial-10-1788456630970?classId=1939",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer entender a curva de demanda e as datas do seu setor."
+ },
+ "m240-2": {
+  "imagem": "/frameworks/m240-2.jpg",
+  "legenda": "Zona de Potência em três perguntas",
+  "manual": "Uma única mudança que vai alavancar você e seu negócio [#1]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/uma-unica-mudanca-que-vai-alavancar-voce-e-seu-negocio-1-17885414926281?classId=1995",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono sente a agenda cheia de tarefas fora do que faz melhor."
+ },
+ "m241-2": {
+  "imagem": "/frameworks/m241-2.jpg",
+  "legenda": "Mapa das 4 entregas do Manual",
+  "manual": "Seu primeiro passo: O \"manual do Manual\"",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/seu-primeiro-passo-o-manual-do-manual-17885414926292?classId=1996",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono acabou de entrar e não sabe por onde começar."
+ },
+ "m242-2": {
+  "imagem": "/frameworks/m242-2.jpg",
+  "legenda": "Sistema Pesquisar, Pensar, Executar",
+  "manual": "Colocando a mão na massa com a inteligência artificial. [#1]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/colocando-a-mao-na-massa-com-a-inteligencia-artificial-1-17885414926293?classId=1997",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Antes de abrir qualquer ferramenta de IA, para decidir qual usar e em que ordem."
+ },
+ "m243-2": {
+  "imagem": "/frameworks/m243-2.jpg",
+  "legenda": "Tipos de venda por contato e contrato",
+  "manual": "Rony: Os 4 mecanismos para construir uma máquina de vendas [AULA AO VIVO]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/rony-os-4-mecanismos-para-construir-uma-maquina-de-vendas-aula-ao-vivo-17885414926304?classId=1998",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você vai definir se sua venda é self-service, low, mid, high touch ou campo."
+ },
+ "m244-2": {
+  "imagem": "/frameworks/m244-2.jpg",
+  "legenda": "As três fases do negócio",
+  "manual": "o MANUAL que Rony construiu empreendendo há 20 ANOS [AO VIVO]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-manual-que-rony-construiu-empreendendo-ha-20-anos-ao-vivo-17885414926305?classId=1999",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer saber em que fase está e o que priorizar."
+ },
+ "m244-3": {
+  "imagem": "/frameworks/m244-3.jpg",
+  "legenda": "Modelo de gestão do líder",
+  "manual": "o MANUAL que Rony construiu empreendendo há 20 ANOS [AO VIVO]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-manual-que-rony-construiu-empreendendo-ha-20-anos-ao-vivo-17885414926305?classId=1999",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono precisa alinhar visão, responsabilidade e incentivos e tirar obstáculos do time."
+ },
+ "m244-5": {
+  "imagem": "/frameworks/m244-5.jpg",
+  "legenda": "Jornada completa do cliente",
+  "manual": "o MANUAL que Rony construiu empreendendo há 20 ANOS [AO VIVO]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-manual-que-rony-construiu-empreendendo-ha-20-anos-ao-vivo-17885414926305?classId=1999",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer aumentar vendas e fazer o cliente voltar."
+ },
+ "m244-6": {
+  "imagem": "/frameworks/m244-6.jpg",
+  "legenda": "Matrizes de priorização e ordenação",
+  "manual": "o MANUAL que Rony construiu empreendendo há 20 ANOS [AO VIVO]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-manual-que-rony-construiu-empreendendo-ha-20-anos-ao-vivo-17885414926305?classId=1999",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono tem muitas tarefas e precisa decidir o que fazer primeiro."
+ },
+ "m245-2": {
+  "imagem": "/frameworks/m245-2.jpg",
+  "legenda": "55 padrões de modelos de negócio",
+  "manual": "Como melhorar o seu modelo de negócios [#2]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-melhorar-o-seu-modelo-de-negocios-2-17885414926306?classId=2000",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono busca ideias de padrões para recombinar e inovar no seu modelo."
+ },
+ "m246-2": {
+  "imagem": "/frameworks/m246-2.jpg",
+  "legenda": "Pirâmide de ferramentas de IA",
+  "manual": "Como acabar com os gargalos de design [#2]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-acabar-com-os-gargalos-de-design-2-17885414926307?classId=2001",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você está em dúvida sobre qual ferramenta de IA adotar para seu problema."
+ },
+ "m246-3": {
+  "imagem": "/frameworks/m246-3.jpg",
+  "legenda": "Matriz copiloto, autopiloto e próxima onda",
+  "manual": "Como acabar com os gargalos de design [#2]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-acabar-com-os-gargalos-de-design-2-17885414926307?classId=2001",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer ver quais serviços tendem a virar software cobrando por resultado."
+ },
+ "m247-2": {
+  "imagem": "/frameworks/m247-2.jpg",
+  "legenda": "Como ter uma sociedade de sucesso",
+  "manual": "Tudo que você precisa saber sobre sociedade [#3]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/tudo-que-voce-precisa-saber-sobre-sociedade-3-17885414926318?classId=2002",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Ao estruturar contrato e rituais com um sócio antes que surjam conflitos."
+ },
+ "m248-2": {
+  "imagem": "/frameworks/m248-2.jpg",
+  "legenda": "Camadas de maturidade em IA",
+  "manual": "Como ter uma analista de dados 24h por dia [#3]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-ter-uma-analista-de-dados-24h-por-dia-3-17885414926319?classId=2003",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer saber em que nível de IA sua empresa está e qual o próximo passo."
+ },
+ "m250-2": {
+  "imagem": "/frameworks/m250-2.jpg",
+  "legenda": "Modelo de Gestão por fase da empresa",
+  "manual": "Como implementar e começar um Modelo de Gestão [#4]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-implementar-e-comecar-um-modelo-de-gestao-4-178854149263111?classId=2005",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono precisa descobrir em que fase está e aplicar as três perguntas."
+ },
+ "m250-3": {
+  "imagem": "/frameworks/m250-3.jpg",
+  "legenda": "Cultura, Estratégia e Gente geram Performance",
+  "manual": "Como implementar e começar um Modelo de Gestão [#4]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-implementar-e-comecar-um-modelo-de-gestao-4-178854149263111?classId=2005",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer entender que performance nasce da união dos três pilares."
+ },
+ "m251-2": {
+  "imagem": "/frameworks/m251-2.jpg",
+  "legenda": "Método dos 6 ingredientes do prompt",
+  "manual": "Como criar seus próprios assistentes-funcionários de AI [#4]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-criar-seus-proprios-assistentes-funcionarios-de-ai-4-178854149263112?classId=2006",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando a IA devolve respostas genéricas e você precisa escrever prompts mais claros e estruturados."
+ },
+ "m251-3": {
+  "imagem": "/frameworks/m251-3.jpg",
+  "legenda": "Assistente de IA em 7 passos",
+  "manual": "Como criar seus próprios assistentes-funcionários de AI [#4]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-criar-seus-proprios-assistentes-funcionarios-de-ai-4-178854149263112?classId=2006",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer criar seu próprio GPT especialista no negócio em cerca de 10 minutos."
+ },
+ "m252-2": {
+  "imagem": "/frameworks/m252-2.jpg",
+  "legenda": "Funil ACP em três camadas",
+  "manual": "Como construir produtos que vendem: o funil ACP [#5]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-construir-produtos-que-vendem-o-funil-acp-5-178854149263113?classId=2007",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono cria produto antes de ter audiência e comunidade que comprem."
+ },
+ "m254-2": {
+  "imagem": "/frameworks/m254-2.jpg",
+  "legenda": "Agente de IA versus Assistente de IA",
+  "manual": "Como ter um headhunter e contratar gente boa com um agente de AI [#05]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-ter-um-headhunter-e-contratar-gente-boa-com-um-agente-de-ai-05-178854149263115?classId=2009",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você precisa decidir se usa um assistente ou monta um agente para a tarefa."
+ },
+ "m255-2": {
+  "imagem": "/frameworks/m255-2.jpg",
+  "legenda": "Líder Nível 5 e Método SCI",
+  "manual": "Como ser um bom líder: O manual do Bernardinho [#6]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-ser-um-bom-lider-o-manual-do-bernardinho-6-178854149263116?classId=2010",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando vai dar feedback ao time ou quer equilibrar humildade e determinação como líder."
+ },
+ "m256-2": {
+  "imagem": "/frameworks/m256-2.jpg",
+  "legenda": "Claude Chat, Cowork ou Code",
+  "manual": "Como analisar empresas com IA e replicar estratégias no seu negócio [#06]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-analisar-empresas-com-ia-e-replicar-estrategias-no-seu-negocio-06-178854149263117?classId=2011",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você não sabe qual ferramenta do Claude usar para pensar, delegar ou construir."
+ },
+ "m257-2": {
+  "imagem": "/frameworks/m257-2.jpg",
+  "legenda": "Os 3 pilares de um bom líder",
+  "manual": "Os 3 pilares de um bom líder: gravação e resumo da aula do Diego Ribas",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/os-3-pilares-de-um-bom-lider-gravacao-e-resumo-da-aula-do-diego-ribas-178854149263118?classId=2012",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer desenvolver sua postura de liderança e aplicar comunicação, paixão e estratégia no dia a dia."
+ },
+ "m258-2": {
+  "imagem": "/frameworks/m258-2.jpg",
+  "legenda": "Ponto de partida: dor, convicção e escala",
+  "manual": "O manual de escala do Guilherme Benchimol [#7]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-manual-de-escala-do-guilherme-benchimol-7-178854149263119?classId=2013",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono ainda não tem clareza de segmento e quer validar uma ideia de negócio."
+ },
+ "m259-2": {
+  "imagem": "/frameworks/m259-2.jpg",
+  "legenda": "Playbook do Claude por fase da startup",
+  "manual": "Como implementar IA na sua rotina e no seu negócio com um Head de IA [#07]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-implementar-ia-na-sua-rotina-e-no-seu-negocio-com-um-head-de-ia-07-178854149263120?classId=2014",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono não sabe qual uso de IA faz sentido para sua fase."
+ },
+ "m260-2": {
+  "imagem": "/frameworks/m260-2.jpg",
+  "legenda": "Os 9 movimentos para sair da operação",
+  "manual": "Como escalar serviços e transformar commodity em diferencial: o manual da Nat Beauty [#8]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-escalar-servicos-e-transformar-commodity-em-diferencial-o-manual-da-nat-bea-178854149263221?classId=2015",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando seu negócio depende da sua mão e você quer montar estrutura, time e escala."
+ },
+ "m261-2": {
+  "imagem": "/frameworks/m261-2.jpg",
+  "legenda": "Matriz de Priorização e Matriz de Ordenação",
+  "manual": "Como ter um agente 24h por dia com o Claude no seu navegador [#08]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-ter-um-agente-24h-por-dia-com-o-claude-no-seu-navegador-08-178854149263222?classId=2016",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer decidir quais tarefas automatizar com IA e em que ordem começar."
+ },
+ "m262-2": {
+  "imagem": "/frameworks/m262-2.jpg",
+  "legenda": "Execução = Foco + Intensidade + Consistência",
+  "manual": "Como criar disciplina operacional e fazer seu time entregar mais [#9]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-criar-disciplina-operacional-e-fazer-seu-time-entregar-mais-9-178854149263223?classId=2017",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono repete metas toda semana e a operação não anda sem ele."
+ },
+ "m264-4": {
+  "imagem": "/frameworks/m264-4.jpg",
+  "legenda": "Planilha do calendário comercial anual",
+  "manual": "Como montar o seu calendário de vendas com IA [#10]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-montar-o-seu-calendario-de-vendas-com-ia-10-178854149263225?classId=2019",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono vai montar o esqueleto do ano com oferta, canal e indicador."
+ },
+ "m265-2": {
+  "imagem": "/frameworks/m265-2.jpg",
+  "legenda": "Framework do Posicionamento Você, Mercado, Sociedade",
+  "manual": "Como transformar marca pessoal em canal de aquisição, com Crasto [#11]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-transformar-marca-pessoal-em-canal-de-aquisicao-com-crasto-11-178854149263226?classId=2020",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você não sabe qual lugar único ocupar com sua marca pessoal."
+ },
+ "m266-2": {
+  "imagem": "/frameworks/m266-2.jpg",
+  "legenda": "Manual de Skills do Claude",
+  "manual": "Como ter um Consultor de Negócios com IA [#11]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-ter-um-consultor-de-negocios-com-ia-11-178854149263227?classId=2021",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer criar uma Skill para uma tarefa que se repete."
+ },
+ "m267-2": {
+  "imagem": "/frameworks/m267-2.jpg",
+  "legenda": "Do zero ao 1, valide antes de escalar",
+  "manual": "Como crescer serviços com qualidade e caixa, por Anny Meisler [#12]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-crescer-servicos-com-qualidade-e-caixa-por-anny-meisler-12-178854149263228?classId=2022",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer validar uma ideia de serviço e crescer sem queimar caixa."
+ },
+ "m268-2": {
+  "imagem": "/frameworks/m268-2.jpg",
+  "legenda": "Claude com MCP versus sem MCP",
+  "manual": "Como usar o Claude para Pequenas Empresas [#12]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-usar-o-claude-para-pequenas-empresas-12-178854149263229?classId=2023",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você copia e cola dados entre ferramentas e o Claude só aconselha."
+ },
+ "m269-2": {
+  "imagem": "/frameworks/m269-2.jpg",
+  "legenda": "Esqueleto dos processos que todo negócio tem",
+  "manual": "Como \"sair\" do operacional sem desmoronar empresa [#13]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-sair-do-operacional-sem-desmoronar-empresa-13-178854149263230?classId=2024",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você precisa listar os processos-chave do seu negócio e não sabe por onde começar."
+ },
+ "m270-2": {
+  "imagem": "/frameworks/m270-2.jpg",
+  "legenda": "Como fazer um bom prompt",
+  "manual": "Uma IA pra montar e melhorar seus Processos Chaves [#13]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/uma-ia-pra-montar-e-melhorar-seus-processos-chaves-13-178854149263231?classId=2025",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando a IA devolve respostas genéricas e o dono precisa estruturar melhor o pedido."
+ },
+ "m271-2": {
+  "imagem": "/frameworks/m271-2.jpg",
+  "legenda": "Framework de contratação por fase",
+  "manual": "Como achar e contratar gente boa, que destrava o negócio [#14]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-achar-e-contratar-gente-boa-que-destrava-o-negocio-14-178854149263232?classId=2026",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você precisa adaptar como contrata à fase atual da sua empresa."
+ },
+ "m272-2": {
+  "imagem": "/frameworks/m272-2.jpg",
+  "legenda": "O trabalho ao redor do trabalho",
+  "manual": "Tenha uma IA que escreve exatamente como você [#14]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/tenha-uma-ia-que-escreve-exatamente-como-voce-14-178854149263233?classId=2027",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer mapear em 30 minutos o que delegar para IA, júnior ou manter."
+ },
+ "m273-2": {
+  "imagem": "/frameworks/m273-2.jpg",
+  "legenda": "Como vender mais com IA e WhatsApp",
+  "manual": "Como vender mais com IA e WhatsApp [#15]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-vender-mais-com-ia-e-whatsapp-15-178854149263234?classId=2028",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando precisa revisar as quatro etapas do processo comercial e aplicar o manual de implementação."
+ },
+ "m273-5": {
+  "imagem": "/frameworks/m273-5.jpg",
+  "legenda": "Funil híbrido entre IA e vendedor",
+  "manual": "Como vender mais com IA e WhatsApp [#15]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-vender-mais-com-ia-e-whatsapp-15-178854149263234?classId=2028",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando quer dividir as etapas da venda entre agente de IA e vendedor."
+ },
+ "m274-2": {
+  "imagem": "/frameworks/m274-2.jpg",
+  "legenda": "Os 9 blocos do Vendedor Automático",
+  "manual": "Monte o seu primeiro Vendedor Automático no WhatsApp [#15]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/monte-o-seu-primeiro-vendedor-automatico-no-whatsapp-15-178854149263235?classId=2029",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Ao montar o agente e conferir se nenhum bloco essencial ficou de fora."
+ },
+ "m274-3": {
+  "imagem": "/frameworks/m274-3.jpg",
+  "legenda": "SPIN Selling, uma pergunta por vez",
+  "manual": "Monte o seu primeiro Vendedor Automático no WhatsApp [#15]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/monte-o-seu-primeiro-vendedor-automatico-no-whatsapp-15-178854149263235?classId=2029",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Ao escrever o roteiro de perguntas do agente sem pular etapas nem empilhar perguntas."
+ },
+ "m274-4": {
+  "imagem": "/frameworks/m274-4.jpg",
+  "legenda": "Jornada de uma mensagem no WhatsApp",
+  "manual": "Monte o seu primeiro Vendedor Automático no WhatsApp [#15]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/monte-o-seu-primeiro-vendedor-automatico-no-whatsapp-15-178854149263235?classId=2029",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Ao configurar as ferramentas e entender o caminho da mensagem até a resposta."
+ },
+ "m274-5": {
+  "imagem": "/frameworks/m274-5.jpg",
+  "legenda": "Chatbot versus agente de SDR",
+  "manual": "Monte o seu primeiro Vendedor Automático no WhatsApp [#15]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/monte-o-seu-primeiro-vendedor-automatico-no-whatsapp-15-178854149263235?classId=2029",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Ao decidir se o atendimento deve só informar ou descobrir a dor do cliente."
+ },
+ "m275-2": {
+  "imagem": "/frameworks/m275-2.jpg",
+  "legenda": "Escolhendo uma recompensa para indicação",
+  "manual": "Como vender mais por indicação [#16]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-vender-mais-por-indicacao-16-178854149263336?classId=2030",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono precisa definir o que oferecer ao cliente que indica."
+ },
+ "m275-3": {
+  "imagem": "/frameworks/m275-3.jpg",
+  "legenda": "Escolhendo uma mecânica de indicação",
+  "manual": "Como vender mais por indicação [#16]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-vender-mais-por-indicacao-16-178854149263336?classId=2030",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono decide se o programa foca captura de leads ou conversão."
+ },
+ "m275-4": {
+  "imagem": "/frameworks/m275-4.jpg",
+  "legenda": "Prazos e esforços do programa",
+  "manual": "Como vender mais por indicação [#16]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-vender-mais-por-indicacao-16-178854149263336?classId=2030",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer planejar o cronograma e os ciclos de execução."
+ },
+ "m275-5": {
+  "imagem": "/frameworks/m275-5.jpg",
+  "legenda": "Ecossistema de indicação",
+  "manual": "Como vender mais por indicação [#16]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-vender-mais-por-indicacao-16-178854149263336?classId=2030",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer mapear quem pode indicar e como gerir o programa."
+ },
+ "m275-6": {
+  "imagem": "/frameworks/m275-6.jpg",
+  "legenda": "As 4 forças de tráfego",
+  "manual": "Como vender mais por indicação [#16]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-vender-mais-por-indicacao-16-178854149263336?classId=2030",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer entender onde a indicação entra entre seus canais de aquisição."
+ },
+ "m276-2": {
+  "imagem": "/frameworks/m276-2.jpg",
+  "legenda": "Como escolher a IA certa",
+  "manual": "Seu radar com IA para não perder nada do seu mercado [#16]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/seu-radar-com-ia-para-nao-perder-nada-do-seu-mercado-16-178854149263337?classId=2031",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você não sabe se usa Sol, Terra ou Luna e o ChatGPT Work."
+ },
+ "m277-2": {
+  "imagem": "/frameworks/m277-2.jpg",
+  "legenda": "Fundamentos de negócio da Stone",
+  "manual": "O manual de vendas e gestão que destravou o crescimento da Stone  [#17]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-manual-de-vendas-e-gestao-que-destravou-o-crescimento-da-stone-17-178854149263338?classId=2032",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono sente que perdeu foco no cliente, no core ou na margem."
+ },
+ "m278-2": {
+  "imagem": "/frameworks/m278-2.jpg",
+  "legenda": "Como escolher a IA certa",
+  "manual": "Como transformar o Claude no cérebro da sua operação [#17]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-transformar-o-claude-no-cerebro-da-sua-operacao-17-178854149263339?classId=2033",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você está em dúvida sobre qual IA assinar e quer evitar gastos inúteis."
+ },
+ "m279-2": {
+  "imagem": "/frameworks/m279-2.jpg",
+  "legenda": "Cronograma da reforma até 2033",
+  "manual": "Manual da reforma tributária: o que donos precisam saber e fazer [#18]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-da-reforma-tributaria-o-que-donos-precisam-saber-e-fazer-178854149263340?classId=2034",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono precisa saber em que ano cada mudança começa a valer."
+ },
+ "m279-3": {
+  "imagem": "/frameworks/m279-3.jpg",
+  "legenda": "Mapa da reforma por setor",
+  "manual": "Manual da reforma tributária: o que donos precisam saber e fazer [#18]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-da-reforma-tributaria-o-que-donos-precisam-saber-e-fazer-178854149263340?classId=2034",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer ver se o seu setor tende a ganhar ou pagar mais."
+ },
+ "m279-4": {
+  "imagem": "/frameworks/m279-4.jpg",
+  "legenda": "Decisão do Simples em setembro",
+  "manual": "Manual da reforma tributária: o que donos precisam saber e fazer [#18]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-da-reforma-tributaria-o-que-donos-precisam-saber-e-fazer-178854149263340?classId=2034",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono precisa escolher entre ficar no DAS ou o regime híbrido."
+ },
+ "m279-5": {
+  "imagem": "/frameworks/m279-5.jpg",
+  "legenda": "Cláusulas contratuais para a reforma",
+  "manual": "Manual da reforma tributária: o que donos precisam saber e fazer [#18]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-da-reforma-tributaria-o-que-donos-precisam-saber-e-fazer-178854149263340?classId=2034",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono vai revisar contratos que atravessam 2027 e precisa proteger a margem."
+ },
+ "m279-6": {
+  "imagem": "/frameworks/m279-6.jpg",
+  "legenda": "Sete perguntas para contador e advogado",
+  "manual": "Manual da reforma tributária: o que donos precisam saber e fazer [#18]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-da-reforma-tributaria-o-que-donos-precisam-saber-e-fazer-178854149263340?classId=2034",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono vai conversar com o contador e quer achar seus pontos cegos."
+ },
+ "m280-2": {
+  "imagem": "/frameworks/m280-2.jpg",
+  "legenda": "Manual de Artefatos: ver, simular, acompanhar",
+  "manual": "Como construir um dashboard financeiro em minutos [#18]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-construir-um-dashboard-financeiro-em-minutos-18-178854149263341?classId=2035",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você for olhar os mesmos números mais de uma vez e precisar de ferramenta."
+ },
+ "m281-2": {
+  "imagem": "/frameworks/m281-2.jpg",
+  "legenda": "Atividades, indicadores e resultado",
+  "manual": "Processo comercial: manual para destravar as vendas [#19]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/processo-comercial-manual-para-destravar-as-vendas-178854149263342?classId=2036",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você cobra o resultado e precisa passar a gerenciar as atividades de venda."
+ },
+ "m281-3": {
+  "imagem": "/frameworks/m281-3.jpg",
+  "legenda": "Metas de atividade por processo",
+  "manual": "Processo comercial: manual para destravar as vendas [#19]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/processo-comercial-manual-para-destravar-as-vendas-178854149263342?classId=2036",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o time sabe o que fazer, mas não sabe quanto fazer."
+ },
+ "m281-4": {
+  "imagem": "/frameworks/m281-4.jpg",
+  "legenda": "Processo de verdade em cinco passos",
+  "manual": "Processo comercial: manual para destravar as vendas [#19]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/processo-comercial-manual-para-destravar-as-vendas-178854149263342?classId=2036",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando seu processo comercial é só uma lista vaga de etapas genéricas."
+ },
+ "m281-5": {
+  "imagem": "/frameworks/m281-5.jpg",
+  "legenda": "Receita por entrada em cada fonte",
+  "manual": "Processo comercial: manual para destravar as vendas [#19]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/processo-comercial-manual-para-destravar-as-vendas-178854149263342?classId=2036",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer comparar quais canais valem mais o seu tempo."
+ },
+ "m281-6": {
+  "imagem": "/frameworks/m281-6.jpg",
+  "legenda": "Rituais de gestão da receita",
+  "manual": "Processo comercial: manual para destravar as vendas [#19]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/processo-comercial-manual-para-destravar-as-vendas-178854149263342?classId=2036",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer rodar cadência de comitê semanal e ajustar o plano."
+ },
+ "m282-2": {
+  "imagem": "/frameworks/m282-2.jpg",
+  "legenda": "Matriz de serviços que a IA engole",
+  "manual": "Monte um Plano de Receita com IA e a mudança de IA em serviços e softwares [#19]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/monte-um-plano-de-receita-com-ia-e-a-mudanca-de-ia-em-servicos-e-softwares-19-178854149263343?classId=2037",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você precisa decidir se compra, vende ou protege um serviço diante da IA."
+ },
+ "m283-2": {
+  "imagem": "/frameworks/m283-2.jpg",
+  "legenda": "Quem paga versus quem usa",
+  "manual": "Manual de go-to-market: estratégias para gerar mais receita pro seu negócio [#20]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-go-to-market-estrategias-para-gerar-mais-receita-pro-seu-negocio-20-178854149263344?classId=2038",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando quem compra é diferente de quem usa e a mensagem precisa convencer ambos."
+ },
+ "m284-2": {
+  "imagem": "/frameworks/m284-2.jpg",
+  "legenda": "As 5 camadas do ChatGPT",
+  "manual": "Como analisar e melhorar seus anúncios com IA [#20]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-analisar-e-melhorar-seus-anuncios-com-ia-20-178854149263345?classId=2039",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer entender qual camada da IA usar para cada tarefa."
+ },
+ "m288-2": {
+  "imagem": "/frameworks/m288-2.jpg",
+  "legenda": "Jornada do cliente e pontos de contato",
+  "manual": "O Mapa da Jornada do Cliente",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-mapa-da-jornada-do-cliente-1789058058973?classId=2044",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando precisa listar cada ponto de contato do cliente, do anúncio ao pós-venda."
+ },
+ "m334-2": {
+  "imagem": "/frameworks/m334-2.jpg",
+  "legenda": "Lacuna do ROI e os quatro movimentos",
+  "manual": "Como criar o site do seu negócio em uma tarde, sem código e sem agência [#23]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-criar-o-site-do-seu-negocio-em-uma-tarde-sem-codigo-e-sem-agencia-23-17926398350661?classId=2105",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono usa IA só para economizar e quer virar lucro."
+ },
+ "m348-2": {
+  "imagem": "/frameworks/m348-2.jpg",
+  "legenda": "Manual da IA que Vende no funil",
+  "manual": "Como usar IA para vender mais e manual de vídeos com IA [#24]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-usar-ia-para-vender-mais-e-manual-de-videos-com-ia-24-17926761374021?classId=2133",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer escolher onde usar IA em cada etapa do funil de vendas."
+ },
+ "m349-2": {
+  "imagem": "/frameworks/m349-2.jpg",
+  "legenda": "Manual de criação de conteúdo em 3 passos",
+  "manual": "Manual de criação de conteúdo: como criar audiência e transformar seguidores em marcas [#26]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-criacao-de-conteudo-como-criar-audiencia-e-transformar-seguidores-em-m-17926761374982?classId=2135",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono não sabe por onde começar a criar conteúdo."
+ },
+ "m349-3": {
+  "imagem": "/frameworks/m349-3.jpg",
+  "legenda": "Planner de conteúdo da régua 60/40",
+  "manual": "Manual de criação de conteúdo: como criar audiência e transformar seguidores em marcas [#26]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-criacao-de-conteudo-como-criar-audiencia-e-transformar-seguidores-em-m-17926761374982?classId=2135",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando for planejar a semana e equilibrar o que funciona com testes."
+ },
+ "m350-2": {
+  "imagem": "/frameworks/m350-2.jpg",
+  "legenda": "Bússola de Inovação, Marca e Produto",
+  "manual": "Manual de Inovação, Marca e Produto do Caio Amato, CEO Global da Oakley [#24]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-inovacao-marca-e-produto-do-caio-amato-ceo-global-da-oakley-24-17926761375873?classId=2137",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer alinhar propósito, marca, inovação e produto e equilibrar os 15% e os 85%."
+ },
+ "m351-2": {
+  "imagem": "/frameworks/m351-2.jpg",
+  "legenda": "As 4 reuniões que todo negócio precisa",
+  "manual": "Mentoria do Manual: Gestão, processos e cultura [#22]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/mentoria-do-manual-gestao-processos-e-cultura-22-17926761376524?classId=2139",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você vai montar os rituais de gestão e quer constância nas reuniões."
+ },
+ "m352-2": {
+  "imagem": "/frameworks/m352-2.jpg",
+  "legenda": "Manual de precificação completo",
+  "manual": "Manual de precificação: como precificar seu produto para não perder dinheiro [#28]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-precificacao-como-precificar-seu-produto-para-nao-perder-dinheiro-28-17926761377795?classId=2141",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono define preço de cabeça e quer ver o passo a passo inteiro."
+ },
+ "m352-3": {
+  "imagem": "/frameworks/m352-3.jpg",
+  "legenda": "Custo real com perda",
+  "manual": "Manual de precificação: como precificar seu produto para não perder dinheiro [#28]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-precificacao-como-precificar-seu-produto-para-nao-perder-dinheiro-28-17926761377795?classId=2141",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono precisa calcular o custo do produto mais vendido incluindo a perda."
+ },
+ "m352-4": {
+  "imagem": "/frameworks/m352-4.jpg",
+  "legenda": "Fórmula do markup",
+  "manual": "Manual de precificação: como precificar seu produto para não perder dinheiro [#28]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-precificacao-como-precificar-seu-produto-para-nao-perder-dinheiro-28-17926761377795?classId=2141",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer transformar despesas e lucro desejado em um multiplicador de preço."
+ },
+ "m352-6": {
+  "imagem": "/frameworks/m352-6.jpg",
+  "legenda": "Exemplo de cálculo do markup",
+  "manual": "Manual de precificação: como precificar seu produto para não perder dinheiro [#28]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-precificacao-como-precificar-seu-produto-para-nao-perder-dinheiro-28-17926761377795?classId=2141",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer ver os percentuais aplicados na fórmula antes de calcular o seu."
+ },
+ "m352-7": {
+  "imagem": "/frameworks/m352-7.jpg",
+  "legenda": "Três alavancas para precificar serviços",
+  "manual": "Manual de precificação: como precificar seu produto para não perder dinheiro [#28]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-precificacao-como-precificar-seu-produto-para-nao-perder-dinheiro-28-17926761377795?classId=2141",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono vende serviço, seu tempo tem limite e o preço precisa subir."
+ },
+ "m353-2": {
+  "imagem": "/frameworks/m353-2.jpg",
+  "legenda": "Alavanca vezes método igual 10x",
+  "manual": "O que te impede de crescer 10x? O Manual de Aquisição do João Carrilho [#23]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/o-que-te-impede-de-crescer-10x-o-manual-de-aquisicao-do-joao-carrilho-23-17926761378706?classId=2143",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer crescer 10x e precisa decidir onde criar vantagem e como escalar."
+ },
+ "m354-2": {
+  "imagem": "/frameworks/m354-2.jpg",
+  "legenda": "Método dos 4 quadrantes do engajamento",
+  "manual": "Manual de como transformar seu time numa máquina de conteúdo e venda [#27]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-como-transformar-seu-time-numa-maquina-de-conteudo-e-venda-27-17926761379797?classId=2145",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando quer montar o programa de engajamento do time, com exemplos por quadrante."
+ },
+ "m354-3": {
+  "imagem": "/frameworks/m354-3.jpg",
+  "legenda": "Time numa máquina de conteúdo e vendas",
+  "manual": "Manual de como transformar seu time numa máquina de conteúdo e venda [#27]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-como-transformar-seu-time-numa-maquina-de-conteudo-e-venda-27-17926761379797?classId=2145",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando precisa de uma visão completa da máquina, do motor de engajamento e da aplicação."
+ },
+ "m354-4": {
+  "imagem": "/frameworks/m354-4.jpg",
+  "legenda": "Fórmula da fábrica de creators",
+  "manual": "Manual de como transformar seu time numa máquina de conteúdo e venda [#27]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-como-transformar-seu-time-numa-maquina-de-conteudo-e-venda-27-17926761379797?classId=2145",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando quer lembrar os quatro quadrantes que, somados, fazem o time criar conteúdo."
+ },
+ "m355-2": {
+  "imagem": "/frameworks/m355-2.jpg",
+  "legenda": "Painel do Modelo de Negócio",
+  "manual": "Manual de Growth: como encontrar as alavancas de crescimento do seu negócio [#25]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-growth-como-encontrar-as-alavancas-de-crescimento-do-seu-negocio-25-17926761381228?classId=2147",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você precisa checar se o CAC fica abaixo do LTV antes de investir."
+ },
+ "m355-3": {
+  "imagem": "/frameworks/m355-3.jpg",
+  "legenda": "Canal Dominante e regra 80-10-10",
+  "manual": "Manual de Growth: como encontrar as alavancas de crescimento do seu negócio [#25]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-growth-como-encontrar-as-alavancas-de-crescimento-do-seu-negocio-25-17926761381228?classId=2147",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você está espalhando energia em vários canais e precisa escolher um para dominar."
+ },
+ "m355-4": {
+  "imagem": "/frameworks/m355-4.jpg",
+  "legenda": "Botões para melhorar a conta",
+  "manual": "Manual de Growth: como encontrar as alavancas de crescimento do seu negócio [#25]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-growth-como-encontrar-as-alavancas-de-crescimento-do-seu-negocio-25-17926761381228?classId=2147",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando a conta não fecha e você quer escolher o que ajustar primeiro."
+ },
+ "m356-2": {
+  "imagem": "/frameworks/m356-2.jpg",
+  "legenda": "Jornada do cliente e pontos de contato",
+  "manual": "IA de Experiência do Cliente para gerar mais recompra [#21]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/ia-de-experiencia-do-cliente-para-gerar-mais-recompra-21-17926761381779?classId=2149",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você vai listar cada etapa da jornada e seus pontos de contato antes de usar IA."
+ },
+ "m357-2": {
+  "imagem": "/frameworks/m357-2.jpg",
+  "legenda": "Fórmula da IA 10x melhor",
+  "manual": "Imersão de Implementação de IA: gravação com os 3 sistemas para vender mais com IA [#27]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/imersao-de-implementacao-de-ia-gravacao-com-os-3-sistemas-para-vender-mais-com-i-179267613824510?classId=2151",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando a IA responde genérico e você quer montar contexto, conexão e prompt."
+ },
+ "m357-3": {
+  "imagem": "/frameworks/m357-3.jpg",
+  "legenda": "Plano de receita em 3 estágios",
+  "manual": "Imersão de Implementação de IA: gravação com os 3 sistemas para vender mais com IA [#27]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/imersao-de-implementacao-de-ia-gravacao-com-os-3-sistemas-para-vender-mais-com-i-179267613824510?classId=2151",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você não sabe de onde vem a venda e precisa planejar receita."
+ },
+ "m357-4": {
+  "imagem": "/frameworks/m357-4.jpg",
+  "legenda": "Calendário comercial e 4 camadas de demanda",
+  "manual": "Imersão de Implementação de IA: gravação com os 3 sistemas para vender mais com IA [#27]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/imersao-de-implementacao-de-ia-gravacao-com-os-3-sistemas-para-vender-mais-com-i-179267613824510?classId=2151",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o mês vem fraco e você precisa encher o calendário de ações."
+ },
+ "m357-5": {
+  "imagem": "/frameworks/m357-5.jpg",
+  "legenda": "Vendedor de IA no WhatsApp passo a passo",
+  "manual": "Imersão de Implementação de IA: gravação com os 3 sistemas para vender mais com IA [#27]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/imersao-de-implementacao-de-ia-gravacao-com-os-3-sistemas-para-vender-mais-com-i-179267613824510?classId=2151",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando quer montar um atendimento automático de leads no WhatsApp com IA."
+ },
+ "m357-6": {
+  "imagem": "/frameworks/m357-6.jpg",
+  "legenda": "Glossário da IA em 4 blocos",
+  "manual": "Imersão de Implementação de IA: gravação com os 3 sistemas para vender mais com IA [#27]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/imersao-de-implementacao-de-ia-gravacao-com-os-3-sistemas-para-vender-mais-com-i-179267613824510?classId=2151",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando termos como projeto, agente, MCP e token confundem e você precisa escolher o modo de trabalho."
+ },
+ "m358-2": {
+  "imagem": "/frameworks/m358-2.jpg",
+  "legenda": "Do pedido ao vídeo pronto em 5 passos",
+  "manual": "Como editar vídeos com IA, em minutos, sem editor e sem agência [#26]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-editar-videos-com-ia-em-minutos-sem-editor-e-sem-agencia-26-179267613829411?classId=2153",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer editar vídeo com IA e precisa do passo a passo completo."
+ },
+ "m359-2": {
+  "imagem": "/frameworks/m359-2.jpg",
+  "legenda": "Marketing de engenharia e os 19 canais",
+  "manual": "Como criar a sua ferramenta de marketing para vender mais? [#25]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-criar-a-sua-ferramenta-de-marketing-para-vender-mais-25-179267613835112?classId=2155",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você depende de anúncio e quer criar uma ferramenta grátis que atrai contatos qualificados."
+ },
+ "m360-2": {
+  "imagem": "/frameworks/m360-2.jpg",
+  "legenda": "IA do Zero em cinco perguntas",
+  "manual": "Manual de IA do zero: o manual definitivo pra quem quer sair do zero na IA [#22]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-de-ia-do-zero-o-manual-definitivo-pra-quem-quer-sair-do-zero-na-ia-179267613840013?classId=2157",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono não sabe qual IA usar, como pedir e se pode confiar."
+ },
+ "m372-2": {
+  "imagem": "/frameworks/m372-2.jpg",
+  "legenda": "Não divida 42 por 5 e 4 decisões",
+  "manual": "Manual do fim da escala 6x1: o essencial que você precisa saber e o que fazer no seu negócio [#29]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-do-fim-da-escala-6x1-o-essencial-que-voce-precisa-saber-e-o-que-fazer-no--1793134776808?classId=2161",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando precisa montar a nova semana de trabalho a partir de 16/12/2026."
+ },
+ "m372-3": {
+  "imagem": "/frameworks/m372-3.jpg",
+  "legenda": "Escalas possíveis na nova regra",
+  "manual": "Manual do fim da escala 6x1: o essencial que você precisa saber e o que fazer no seu negócio [#29]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-do-fim-da-escala-6x1-o-essencial-que-voce-precisa-saber-e-o-que-fazer-no--1793134776808?classId=2161",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando precisa escolher qual escala adotar para equipe de fim de semana ou operação contínua."
+ },
+ "m372-4": {
+  "imagem": "/frameworks/m372-4.jpg",
+  "legenda": "Dúvidas sobre jornada de 6h e 36h",
+  "manual": "Manual do fim da escala 6x1: o essencial que você precisa saber e o que fazer no seu negócio [#29]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-do-fim-da-escala-6x1-o-essencial-que-voce-precisa-saber-e-o-que-fazer-no--1793134776808?classId=2161",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando tem empregados de jornada reduzida e quer saber se algo muda."
+ },
+ "m376-2": {
+  "imagem": "/frameworks/m376-2.jpg",
+  "legenda": "Mapa da Operação Eficiente",
+  "manual": "Onde implementar IA pra ter mais eficiência e novo sistema de Donos [#28]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/onde-implementar-ia-pra-ter-mais-eficiencia-e-novo-sistema-de-donos-28-1793832982722?classId=2169",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono não sabe por onde começar a usar IA na operação."
+ },
+ "m376-3": {
+  "imagem": "/frameworks/m376-3.jpg",
+  "legenda": "Instalação do Sistema de Donos",
+  "manual": "Onde implementar IA pra ter mais eficiência e novo sistema de Donos [#28]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/onde-implementar-ia-pra-ter-mais-eficiencia-e-novo-sistema-de-donos-28-1793832982722?classId=2169",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer instalar as 25 skills no Claude em cerca de 3 minutos."
+ },
+ "m378-2": {
+  "imagem": "/frameworks/m378-2.jpg",
+  "legenda": "Os 10 usos de IA para audiência",
+  "manual": "Como criar uma máquina de posts com IA [#29]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-criar-uma-maquina-de-posts-com-ia-29-1793832982829?classId=2173",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer saber onde a IA ajuda a postar e qual uso começar."
+ },
+ "m387-2": {
+  "imagem": "/frameworks/m387-2.jpg",
+  "legenda": "Escada da Qualidade",
+  "manual": "Como você garante a qualidade da entrega com IA sem precisar olhar tudo [#30]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-voce-garante-a-qualidade-da-entrega-com-ia-sem-precisar-olhar-tudo-30-1795121412005?classId=2185",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer saber em que degrau está a qualidade da sua empresa e quanto custa cada erro."
+ },
+ "m387-3": {
+  "imagem": "/frameworks/m387-3.jpg",
+  "legenda": "Régua da Qualidade em 5 passos",
+  "manual": "Como você garante a qualidade da entrega com IA sem precisar olhar tudo [#30]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-voce-garante-a-qualidade-da-entrega-com-ia-sem-precisar-olhar-tudo-30-1795121412005?classId=2185",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você precisa transformar o jeito certo em nota de 0 a 10 para a IA conferir."
+ },
+ "m389-2": {
+  "imagem": "/frameworks/m389-2.jpg",
+  "legenda": "A Escada do Lucro em 5 degraus",
+  "manual": "Como você monta sua DRE com IA e descobre se o seu negócio deu lucro de verdade [#31]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-voce-monta-sua-dre-com-ia-e-descobre-se-o-seu-negocio-deu-lucro-de-verdade--1795121412102?classId=2198",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono vende bem, mas não sabe onde o dinheiro some."
+ },
+ "m389-3": {
+  "imagem": "/frameworks/m389-3.jpg",
+  "legenda": "A Escada do Lucro por segmento",
+  "manual": "Como você monta sua DRE com IA e descobre se o seu negócio deu lucro de verdade [#31]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-voce-monta-sua-dre-com-ia-e-descobre-se-o-seu-negocio-deu-lucro-de-verdade--1795121412102?classId=2198",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando o dono quer comparar seus degraus com os de negócios parecidos com o dele."
+ },
+ "m392-2": {
+  "imagem": "/frameworks/m392-2.jpg",
+  "legenda": "Escada de confiança da IA no WhatsApp",
+  "manual": "Como você coloca uma IA dentro do seu WhatsApp [#32]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-voce-coloca-uma-ia-dentro-do-seu-whatsapp-32-1795659083777?classId=2200",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer colocar a IA no WhatsApp sem arriscar errar com clientes."
+ },
+ "m393-2": {
+  "imagem": "/frameworks/m393-2.jpg",
+  "legenda": "Manual do Akkari em cinco passos",
+  "manual": "Como você erra menos e cria diferencial competitivo no seu mercado: O Manual do Akkari [#34]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-do-akkari-como-decidir-feito-jogador-de-poker-34-1795821434676?classId=2202",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você quer revisar as decisões da semana e errar menos."
+ },
+ "m394-2": {
+  "imagem": "/frameworks/m394-2.jpg",
+  "legenda": "A Escada da 6x1",
+  "manual": "Como você enfrenta o fim da 6x1 sem perder margem, com IA [#33]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-voce-enfrenta-o-fim-da-6x1-sem-perder-margem-com-ia-33-1796266721122?classId=2204",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Você tem gente na 6x1 e precisa decidir como cobrir as horas antes de contratar."
+ },
+ "m397-2": {
+  "imagem": "/frameworks/m397-2.jpg",
+  "legenda": "Escada da Delegação em 4 degraus",
+  "manual": "Como você usa o Muse, o novo agente de IA da Meta, pra tirar tarefa do seu dia [#34]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-voce-usa-o-muse-o-novo-agente-de-ia-da-meta-pra-tirar-tarefa-do-seu-dia-34-1796664547951?classId=2210",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando quiser passar tarefas à IA sem perder o controle e decidir o degrau."
+ },
+ "m398-2": {
+  "imagem": "/frameworks/m398-2.jpg",
+  "legenda": "4 rituais de cabeça de pequeno",
+  "manual": "Manual do Diego Barreto: como inovar rápido e implementar cultura de IA, do jeito iFood [#36]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-do-diego-barreto-como-transformar-dados-e-ia-em-receita-36-1797025381328?classId=2274",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando sua empresa cresceu e está ficando lenta nas decisões, metas e agenda."
+ },
+ "m398-3": {
+  "imagem": "/frameworks/m398-3.jpg",
+  "legenda": "3 travas na contratação",
+  "manual": "Manual do Diego Barreto: como inovar rápido e implementar cultura de IA, do jeito iFood [#36]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-do-diego-barreto-como-transformar-dados-e-ia-em-receita-36-1797025381328?classId=2274",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você vai contratar alguém e quer errar menos na escolha das pessoas."
+ },
+ "m398-4": {
+  "imagem": "/frameworks/m398-4.jpg",
+  "legenda": "Jet ski, lancha, transatlântico",
+  "manual": "Manual do Diego Barreto: como inovar rápido e implementar cultura de IA, do jeito iFood [#36]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/manual-do-diego-barreto-como-transformar-dados-e-ia-em-receita-36-1797025381328?classId=2274",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Quando você tem uma ideia nova e quer testá-la sem perder dinheiro nem tempo."
+ },
+ "m401-2": {
+  "imagem": "/frameworks/m401-2.jpg",
+  "legenda": "Os 4 Cs do preço de 2027",
+  "manual": "Como você usa o sistema de IA da Reforma Tributária pra saber o impacto dela no seu negócio [#35]",
+  "link": "https://plataforma.manualdedonos.com.br/m/lessons/como-voce-usa-o-sistema-de-ia-da-reforma-tributaria-pra-saber-o-impacto-dela-no-seu-negocio-35-1797432911563?classId=2286",
+  "fonte": "imagem do manual (texto da aula ou PDF) na Waid",
+  "quando": "Dono quer saber se precisa subir o preço em janeiro por causa da reforma."
  }
 }
